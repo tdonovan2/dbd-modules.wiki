@@ -8,5 +8,5 @@
 
 # Instructions
 ## [Building](Building) mod_vhost_dbd and mod_log_dbd on Linux or Windows
-## Configuring and using [mod_log_dbd]
-## Configuring and using [mod_vhost_dbd]
+## Configuring and using [mod_log_dbd](mod_log_dbd)
+## Configuring and using [mod_vhost_dbd](mod_vhost_dbd)
