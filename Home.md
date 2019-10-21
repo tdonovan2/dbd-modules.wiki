@@ -7,6 +7,6 @@
 **mod_vhost_dbd** overrides the [DocumentRoot](http://httpd.apache.org/docs/current/mod/core.html#documentroot) directory using an SQL query. 
 
 # Instructions
-## [Building] mod_vhost_dbd and mod_log_dbd on Linux or Windows
+## [Building](Building) mod_vhost_dbd and mod_log_dbd on Linux or Windows
 ## Configuring and using [mod_log_dbd]
 ## Configuring and using [mod_vhost_dbd]
